@@ -1,0 +1,24 @@
+{
+  "name": "sample-ui-ux-pro-max-skill",
+  "version": "1.0.0",
+  "description": "[ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/) を試すためのサンプルリポジトリです。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dhythm/sample-ui-ux-pro-max-skill.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dhythm/sample-ui-ux-pro-max-skill/issues"
+  },
+  "homepage": "https://github.com/dhythm/sample-ui-ux-pro-max-skill#readme",
+  "dependencies": {
+    "agent-browser": "^0.25.3"
+  }
+}
